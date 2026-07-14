@@ -1,0 +1,9 @@
+{
+  "parcel": {"type":"Feature","properties":{"name":"Williamson County demo parcel"},"geometry":{"type":"Polygon","coordinates":[[[-97.7000,30.5500],[-97.6900,30.5500],[-97.6900,30.5570],[-97.7000,30.5570],[-97.7000,30.5500]]]}},
+  "constraints": [
+    {"id":"wetlands","label":"NWI wetlands","buffer_feet":100,"geojson":{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"source":"USFWS NWI"},"geometry":{"type":"Polygon","coordinates":[[[-97.6982,30.5510],[-97.6945,30.5510],[-97.6945,30.5535],[-97.6982,30.5535],[-97.6982,30.5510]]]}}]}},
+    {"id":"floodplain","label":"FEMA 100-year floodplain","buffer_feet":0,"geojson":{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"source":"FEMA NFHL"},"geometry":{"type":"Polygon","coordinates":[[[-97.6920,30.5500],[-97.6900,30.5500],[-97.6900,30.5570],[-97.6920,30.5570],[-97.6920,30.5500]]]}}]}},
+    {"id":"transmission","label":"Transmission corridor","buffer_feet":50,"geojson":{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"source":"screening line"},"geometry":{"type":"LineString","coordinates":[[-97.6995,30.5560],[-97.6910,30.5512]]}}]}},
+    {"id":"buildings","label":"Existing buildings","buffer_feet":15,"geojson":{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"source":"building footprint"},"geometry":{"type":"Polygon","coordinates":[[[-97.6960,30.5545],[-97.6952,30.5545],[-97.6952,30.5551],[-97.6960,30.5551],[-97.6960,30.5545]]]}}]}}
+  ]
+}
